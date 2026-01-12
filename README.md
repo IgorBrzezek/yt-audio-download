@@ -27,7 +27,9 @@ Before you begin, ensure you have the following installed and accessible in your
 3. FFmpeg & FFprobe: Required for conversion, progress reporting, and metadata analysis. They are usually bundled together.
    - (https://ffmpeg.org/download.html)
 4. colorama (Python library):
-   pip install colorama or python3 -m pip install colorama
+   pip install colorama 
+   or 
+   python3 -m pip install colorama
 
 ## Installation
 
