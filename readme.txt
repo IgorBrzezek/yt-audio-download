@@ -42,6 +42,8 @@ Installation
 2. Download the script `youtube_audio_extractor.py` to your computer.
 3. (Optional on Linux/macOS) Make the script executable:
    chmod +x youtube_audio_extractor.py
+4. If you get an error about a missing library, e.g. "colorama", you need to install it on your system, for example: 
+python3 -m pip install colorama
 
 ----------------
 Usage
